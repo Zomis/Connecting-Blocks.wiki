@@ -10,6 +10,16 @@ To get started:
 4. Download some already existing [.tmx files](https://github.com/Zomis/Connecting-Blocks/tree/master/android/assets/levels/tutorial) and place them in your levelset directory.
 5. Rename the tmx files you downloaded to `yourlevelsetname-x.tmx`, where `yourlevelsetname` is the name of your levelset directory and `x` is the level number for that level. Changing a level number is as easy as changing the file name.
 
+So the directory structure will be like this:
+
+    your_levels/
+        tiles.png
+        somelevelset/
+            somelevelset-1.tmx
+            somelevelset-2.tmx
+            somelevelset-3.tmx
+            ...
+
 Now open the tmx files in tiled.
 
 Inside tiled, enable the following options:
@@ -17,6 +27,10 @@ Inside tiled, enable the following options:
 - View --> Snap to Grid
 
 Now you're ready to go!
+
+#Testing your maps
+
+To test your maps on Android, create a directory named `connBlocks` (**case-sensetive!**) on your external storage. Inside it, create a directory named `levels`. Put your `somelevelset/` levelset directory there.
 
 ##Map Layers
 
