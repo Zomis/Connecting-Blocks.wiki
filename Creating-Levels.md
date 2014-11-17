@@ -3,6 +3,7 @@
 Connecting Blocks uses the free, easy to use and flexible map editor [Tiled](http://www.mapeditor.org/) for levels.
 
 To get started:
+
 1. Download [Tiled](http://www.mapeditor.org/)
 2. Download the [tiles.png](https://github.com/Zomis/Connecting-Blocks/tree/master/android/assets/levels) file to an empty directory on your computer.
 3. In this directory, create a subdirectory with the name of your levelset. This will be your levelset directory.
