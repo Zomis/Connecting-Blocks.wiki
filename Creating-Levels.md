@@ -59,6 +59,8 @@ In this layer, use the Stamp Brush, Bucket Fill, and Eraser as you like to creat
 
 ###Connections
 
+All connections must be placed in a layer which name *begins* with `conn`.
+
 For an introduction to Map Objects and Custom Properties, see "Map Objects" above.
 
 The following properties can be used on connections:
@@ -71,13 +73,15 @@ The following properties can be used on connections:
 
 ###Specials
 
+All specials must be placed in a layer which name *begins* with `spec`.
+
 For an introduction to Map Objects and Custom Properties, see "Map Objects" above.
 
 The following properties can be used on specials:
 
 - `blockBreak`: Will destroy parts of a connection. Can be used to split a connection in two.
 - `blockCreator`: Bumping into this will create a new block for the connection on this position.
-- `blockLink`: 
+- `blockLink`: Set the value of this to a number. It works as a teleporter, so blocks entering one `blockLink` will exit the other with the same number.
 - `modifier`: Bumping into this will modify the layout of the connection
 - `forward`: Entering this will continue to move the connection forward until it passes it or bumps into an obstacle.
 - `denyDirections`: Set the value of this to a string indicating which directions are not allowed to enter this block from. The value "LR" for example will make it impossible to enter this tile from the left or right side.
