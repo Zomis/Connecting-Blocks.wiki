@@ -90,3 +90,4 @@ The following properties can be used on specials:
 - `minSize` and `maxSize`: Specify integer values for these two to limit the size of connections entering them. A connection with size outside the specified range will not be able to move here.
 - `requiredColor`: Set the value to a connectionGroups bitmask to require a connection to have the bitmask for it to move here. A connection that does not have the required colors may not enter.
 - `deniedColor`: Set the value to a connectionGroups bitmask to prevent a connection having that bitmask to move here.
+- `move`: When entered, forces the connection to move to a specific direction. Possible values: `L`, `R`, `U`, `D` (Left, Right, Up, Down)
